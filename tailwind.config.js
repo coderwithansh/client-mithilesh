@@ -1,8 +1,8 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
   content: [
-    "./app/**/*.{js,jsx}",
-    "./components/**/*.{js,jsx}",
+    "./app/**/*.{js,jsx,ts,tsx}",
+    "./components/**/*.{js,jsx,ts,tsx}",
   ],
   theme: {
     extend: {
@@ -14,7 +14,8 @@ module.exports = {
         lime: "#d6ff3f",
       },
       fontFamily: {
-        editorial: ["Georgia", "serif"],
+        editorial: ["MADE SAONARA", "serif"],
+        nature: ["ZTNature", "sans-serif"],
       },
       letterSpacing: {
         "widest-plus": "0.22em",

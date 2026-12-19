@@ -1,25 +1,32 @@
 const driveImg = (id) => `https://drive.google.com/thumbnail?id=${id.trim()}&sz=w1200`;
 
-export const data_Priya_and_Sharthak = [
-  { id: 1, link: driveImg("1Fg_FVCoLLMgZKtKT2Qj2rlpJBLjfMaeB") },
-  { id: 2, link: driveImg("15fVuH_BSNSFwWJhsmqBNmHxiDuFmfV9K") },
-  { id: 3, link: driveImg("1JKLtcjeFaH6G57mRAlSrVsKX_zkJ8YQt") },
-  { id: 4, link: driveImg("1JchSeRIXYd0EXXyS36wDx-hg_zMLQa_U") },
-  { id: 5, link: driveImg("1GE1nMdSYNfp-K9Zl8HETr372VOprSCJa") },
-  { id: 6, link: driveImg("1yoECz8-sxjdopBHcer2pWEsRVg02el2r") },
-  { id: 7, link: driveImg("13EPdlurnHQ6qZvFgd-GRjOv_sFHJQMDp") },
-  { id: 8, link: driveImg("1d8d-dsOK7H7ynThyFQlfjPMwnx9soDuG") },
-  { id: 9, link: driveImg("1Br6fYuktiIlH9GkKGq2cr5VuKL9PYlnr") },
-//   { id: 10, link: driveImg("1meJmsESqezpiXRxX4YVarGSc7VNUlSMH") },
-  { id: 11, link: driveImg("1x4HBQhufUZRqEENJgEKeFzYbT0aOp4_W") },
-  { id: 12, link: driveImg("1oHss-JLOVH2eHaB9VPY91Nw178iequhT") },
-  { id: 13, link: driveImg("1X-6LTodzKuQ6jJ2U8ThdVxu2gkPOejEO") },
-  { id: 14, link: driveImg("1uHQSwLCtgVDK0BjxSlSFSjwy8q5SGwqJ") },
-  { id: 15, link: driveImg("1YcvEwMiylVkGGs4YkXpLBAVR_rKcm9ge") },
-  { id: 16, link: driveImg("19yVHy5C08p7WzSXxYeoA7hrBPjxcrJkv") },
-  { id: 17, link: driveImg("1T3GIcGW0emNq82r7JNNcRQfOdQFEa2q5") },
-  { id: 18, link: driveImg("11iFWmdONJJRRuIwkCKCpwBT8yLKwmEsh") },
-  { id: 19, link: driveImg("1FoS2gDaq8ZHXcPjXjI_mrcwGRWMYEKcv") },
+export const data_Priya_and_Lokash = [
+   { id: 1, link: driveImg("1QmoUhH5RRBZN8LChXnT0H9V46_g6zU9R") },
+  { id: 2, link: driveImg("1S-pV674Z8RmcUOleuN3ZISvESMcxjc4Y") },
+  { id: 3, link: driveImg("1PSfldSSJHECFv6k_5QurFxOTZAzlcOQe") },
+  { id: 4, link: driveImg("1Nw8GWvgA95ScW2ccCHciEhheAquI8rl3") },
+  { id: 5, link: driveImg("1KwPUFLuSNbh7oRvZP9UjVqvOIL18Q3QW") },
+  { id: 6, link: driveImg("1KLuXx-KXtGTL4-njEMz5T2YRXpFE_ugg") },
+  { id: 7, link: driveImg("1ix-nUhKh8EG_ChAaTDIVl1e1z_7gu-n_") },
+  { id: 8, link: driveImg("1bzcxG7oApKkrAtOIPafxhw01quYWbexV") },
+  { id: 9, link: driveImg("1RFljnG5jjF0oktBbXEC3SkPhCMvcHO7c") },
+  { id: 10, link: driveImg("1BTmCM9FKiLBJWD-NnVCk7JV-z8WCPCPI") },
+  { id: 11, link: driveImg("1xW9FIwU14BLtdS9ZTZFY1-57RDuHYisL") },
+  { id: 12, link: driveImg("1wdKQrhm6k_h2fdU--M_7LVFxvvHkDUum") },
+  { id: 13, link: driveImg("13Il8P2hvKHaD50HMpZnYXPOtrTgybO5W") },
+  { id: 14, link: driveImg("1DNldHpxsobhmXlFoz0dI_xNMwjzPDKDf") },
+  { id: 15, link: driveImg("1ddzaIBFm-P3KE3EoLIgzt1j1JrN40h4E") },
+  { id: 16, link: driveImg("1a_uRWnSt_pAua12jqaodKQrutw8QKX6I") },
+  { id: 17, link: driveImg("1mj7yrKj-P6506AJGZfyBdiArHGdsKY8q") },
+  { id: 18, link: driveImg("1Ciqw9_o8NCWw7uoaiEeVqiTsJEk_FzRi") },
+  { id: 19, link: driveImg("1VmxXQUBNl6ETWZ0L0YyJ5-NhuxiTTj6E") },
+  { id: 20, link: driveImg("1THA_e0KmKk_R3498_ybAaHOpXTHDT7fn") },
+  { id: 21, link: driveImg("1VQSWZEc4Bza0YHLktiNlQnPK5AFH22Pe") },
+  { id: 22, link: driveImg("1LNDp4O8sPQGYIVLca_g87eHcqoXOAYCX") },
+  { id: 23, link: driveImg("17Mk8sMGFlHrAt-k_iZ42jC_9cGoPpwOm") },
+  { id: 24, link: driveImg("1NpmA2HPkqSMy5-8SALwRh1eZkOhe8TFo") },
+  { id: 25, link: driveImg("1GpPwOh2uwfBUpTDQtdfBkOLET-vUnpSF") },
+  { id: 26, link: driveImg("1IEGJ5CNkJZLT3ZKiVlmYgYW-eGz6ANZ8") },
 ];
 
 export const data_logo = [
@@ -53,6 +60,8 @@ export const data_baby_shoot = [
   { id: 22, link: driveImg("1SiATmgXN7lJC7Sa7F2tdpSpcV0CCeaP9") },
   { id: 23, link: driveImg("1ObJfXFG9no4PbiOTPqG3oj-0w7P-PDqB") },
   { id: 24, link: driveImg("1BmSMtD9XgUl7WRX3VPszZNnxSNJN7Pc_") },
+  { id: 25, link: driveImg("1hV09qzn9Gf-OW08PDIf-2pfN_bsxTgjt") },
+//   { id: 26, link: "https://drive.google.com/file/d/1hV09qzn9Gf-OW08PDIf-2pfN_bsxTgjt/view?usp=drive_link" }
 ];
 
 export const data_akshay_sakshi = [

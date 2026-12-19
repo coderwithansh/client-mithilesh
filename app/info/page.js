@@ -1,17 +1,17 @@
 import ClientPhoto from "../../components/ClientPhoto";
 
 export default function Info() {
-  const clientPhoto = "/mithlesh.jpg";
+  const clientPhoto = "https://drive.google.com/file/d/12WxwoZJrq1q68if2gmo3twGwXB4D-IqM/view?usp=drive_link";
 
   return (
-    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-16 sm:py-20 lg:px-[8%]">
-      <p className="text-[10px] font-bold tracking-[2px] text-muted">
+    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-10 sm:py-15 lg:px-[8%]">
+      {/* <p className="text-[10px] font-bold tracking-[2px] text-muted">
         01 / THE CREATIVE
-      </p>
+      </p> */}
 
       <h1 className="mb-12 mt-7 text-6xl font-medium leading-none tracking-[-4px] sm:mb-16 sm:text-8xl lg:text-[clamp(58px,8vw,112px)] lg:tracking-[-7px]">
-        About
-        <em className="mt-2 block font-editorial font-normal">MITHLESH AKD.</em>
+        {/* About */}
+        <em className="mt-2 block font-editorial font-normal">MITHLESH AKD</em>
       </h1>
 
       <div className="grid gap-10 border-t border-line pt-9 md:grid-cols-2 md:gap-[12%]">
@@ -23,7 +23,7 @@ export default function Info() {
             />
           </div>
 
-          <div className="space-y-6 font-editorial text-[25px] leading-snug sm:text-[32px]">
+          <div className="space-y-6  text-[25px] leading-snug sm:text-[32px] font-nature">
             <p>
               I work with colour, composition and detail to give photographs a
               character of their own.
@@ -42,7 +42,7 @@ export default function Info() {
             <span className="text-[10px] font-bold tracking-[2px] text-muted">
               SPECIALITIES
             </span>
-            <ul className="mt-3 space-y-1 text-2xl font-medium">
+            <ul className="mt-3 space-y-1 text-2xl font-nature">
               <li>Colorist</li>
               <li>Album Designer</li>
               <li>Visual Storyteller</li>
@@ -53,8 +53,8 @@ export default function Info() {
             <span className="text-[10px] font-bold tracking-[2px] text-muted">
               EXPERIENCE
             </span>
-            <h2 className="mt-3 text-2xl font-medium">5+ Years</h2>
-            <p className="mt-2 max-w-md text-sm leading-7 text-muted">
+            <h2 className="mt-3 text-2xl font-nature">5+ Years</h2>
+            <p className="mt-2 max-w-md text-sm leading-7 text-muted font-nature">
               Creating visuals with a focus on mood, colour and visual identity.
             </p>
           </div>
@@ -63,7 +63,7 @@ export default function Info() {
             <span className="text-[10px] font-bold tracking-[2px] text-muted">
               MY APPROACH
             </span>
-            <p className="mt-3 max-w-md text-sm leading-7 text-muted">
+            <p className="mt-3 max-w-md text-sm leading-7 text-muted font-nature">
               For me, it&apos;s never just about making an image look beautiful
               — it&apos;s about preserving the feeling behind it.
             </p>
@@ -71,10 +71,10 @@ export default function Info() {
         </div>
       </div>
 
-      <div className="mt-20 flex flex-col justify-between gap-2 border-t border-line pt-5 text-[10px] uppercase tracking-[2px] text-muted sm:flex-row">
+      {/* <div className="mt-20 flex flex-col justify-between gap-2 border-t border-line pt-5 text-[10px] uppercase tracking-[2px] text-muted sm:flex-row">
         <span>MITHLESH AKD — ART KEYFRAME DESIGN</span>
         <span>COLOUR GRADING &bull; ALBUM DESIGN &bull; VISUAL STORYTELLING</span>
-      </div>
+      </div> */}
     </section>
   );
 }

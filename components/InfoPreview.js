@@ -4,7 +4,8 @@ import { IoArrowForwardCircle } from "react-icons/io5";
 
 export default function InfoPreview() {
     return (
-        <section className="border-t border-black/10 px-[8%] py-24">
+        <>
+        {/* <section className="border-t border-black/10 px-[8%] py-24">
             <p className="text-xs tracking-[3px] text-neutral-500">01 / ABOUT</p>
             <h2 className="mt-5 text-5xl sm:text-7xl">
                 About <em>AKD.</em>
@@ -30,6 +31,7 @@ export default function InfoPreview() {
                 VIEW FULL INFO
                 <IoArrowForwardCircle size={18} />
             </Link>
-        </section>
+        </section> */}
+        </>
     );
 }

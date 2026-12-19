@@ -2,6 +2,33 @@
 @tailwind components;
 @tailwind utilities;
 
-html { scroll-behavior: smooth; }
-body { margin: 0; }
-::selection { background: #d6ff3f; color: #171715; }
+/* Custom Fonts */
+@font-face {
+  font-family: "MADE SAONARA";
+  src: url("/fonts/MADE SAONARA PERSONAL USE.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ZTNature";
+  src: url("/fonts/ZTNature-Medium.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+::selection {
+  background: #d6ff3f;
+  color: #171715;
+}

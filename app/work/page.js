@@ -3,7 +3,7 @@
 import { Suspense, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import {
-  data_Priya_and_Sharthak,
+  data_Priya_and_Lokash,
   data_akshay_sakshi,
   data_aditya_preeti,
   data_baby_shoot,
@@ -22,11 +22,11 @@ function getDriveImg(url) {
 const albums = [
   {
     number: "01",
-    slug: "priya-sharthak",
-    client: "Priya & Sharthak",
+    slug: "priya-Loukash",
+    client: "PRIYA & LOUKESH",
     type: "WEDDING",
-    cover: getDriveImg(data_Priya_and_Sharthak?.[11]?.link),
-    photos: (data_Priya_and_Sharthak || []).map((item) => ({
+    cover: getDriveImg(data_Priya_and_Lokash?.[2]?.link),
+    photos: (data_Priya_and_Lokash || []).map((item) => ({
       id: item.id,
       image: getDriveImg(item.link),
     })),
@@ -34,7 +34,7 @@ const albums = [
   {
     number: "02",
     slug: "akshay-sakshi",
-    client: "Akshay & Sakshi",
+    client: "AKSHAY & SAKSHI",
     type: "WEDDING",
     cover: getDriveImg(data_akshay_sakshi?.[18]?.link),
     photos: (data_akshay_sakshi || []).map((item) => ({
@@ -45,9 +45,9 @@ const albums = [
   {
     number: "03",
     slug: "aditya-preeti",
-    client: "Aditya & Preeti",
+    client: "ADITYA & PREETI",
     type: "WEDDING",
-    cover: getDriveImg(data_aditya_preeti?.[18]?.link),
+    cover: getDriveImg(data_aditya_preeti?.[19]?.link),
     photos: (data_aditya_preeti || []).map((item) => ({
       id: item.id,
       image: getDriveImg(item.link),
@@ -56,9 +56,9 @@ const albums = [
   {
     number: "04",
     slug: "baby-shoot",
-    client: "Baby Shoot",
+    client: "BABY SHOOT",
     type: "PORTRAIT",
-    cover: getDriveImg(data_baby_shoot?.[0]?.link),
+    cover: getDriveImg(data_baby_shoot?.[24]?.link),
     photos: (data_baby_shoot || []).map((item) => ({
       id: item.id,
       image: getDriveImg(item.link),
@@ -80,13 +80,13 @@ function WorkContent() {
   const activeAlbum = albums.find((a) => a.slug === selectedSlug);
 
   return (
-    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-16 sm:py-20 lg:px-[8%]">
-      <p className="text-[10px] font-bold tracking-[2px] text-muted">
+    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-12 sm:py-20 lg:px-[8%]">
+      {/* <p className="text-[10px] font-bold tracking-[2px] text-muted">
         02 / SELECTED PROJECTS
-      </p>
+      </p> */}
 
       <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
-        <h1 className="mb-10 mt-7 text-6xl font-medium leading-none tracking-[-4px] sm:text-8xl lg:text-[clamp(58px,8vw,112px)] lg:tracking-[-7px]">
+        <h1 className="mb-0 text-6xl font-editorial font-medium leading-none tracking-[-4px] sm:text-8xl lg:text-[clamp(58px,8vw,112px)] lg:tracking-[-7px]">
           {activeAlbum ? (
             <>
               {activeAlbum.client.split("&")[0]}
@@ -101,21 +101,21 @@ function WorkContent() {
             </>
           ) : (
             <>
-              Selected <em className="font-editorial font-normal">work.</em>
+              {/* Selected <em className="font-editorial font-normal">work</em> */}
             </>
           )}
         </h1>
 
-        <p className="mb-10 text-[13px] leading-7 text-muted">
+        {/* <p className="mb-10 text-[13px] leading-7 font-nature text-muted">
           A collection of frames, colors
           <br />
           and visual identities.
-        </p>
+        </p> */}
       </div>
 
       {/* Filter Tabs */}
-      <div className="mb-12 flex flex-wrap gap-6 border-b border-black/10 pb-4 text-[11px] font-bold tracking-[2px]">
-        <button
+      <div className="mb-5 flex flex-wrap gap-6 border-b border-black/10 pb-4 text-[11px] font-bold font-nature tracking-[2px]">
+        {/* <button
           onClick={() => setSelectedSlug("all")}
           className={`uppercase transition ${
             selectedSlug === "all"
@@ -124,7 +124,7 @@ function WorkContent() {
           }`}
         >
           ALL PROJECTS
-        </button>
+        </button> */}
 
         {albums.map((album) => (
           <button
@@ -146,13 +146,14 @@ function WorkContent() {
         <div>
           <div className="mb-8 flex items-center justify-between">
             <span className="text-[10px] font-bold tracking-[2px] text-muted">
-              {activeAlbum.number} / {activeAlbum.type} — {activeAlbum.photos.length} FRAMES
+              {/* {activeAlbum.number} / {activeAlbum.type} — {activeAlbum.photos.length} FRAMES */}
             </span>
             <button
               onClick={() => setSelectedSlug("all")}
               className="text-[11px] font-bold tracking-[2px] underline underline-offset-4 hover:opacity-60"
             >
-              ← BACK TO ALL PROJECTS
+               BACK 
+              {/* TO ALL PROJECTS */}
             </button>
           </div>
 
@@ -198,9 +199,9 @@ function WorkContent() {
               <div className="flex items-center justify-between pt-4">
                 <div>
                   <span className="text-[9px] font-bold tracking-[2px] text-muted">
-                    {project.number} / {project.type}
+                    {/* {project.number} / {project.type} */}
                   </span>
-                  <h2 className="mt-2 text-[17px] font-medium">
+                  <h2 className="mt-2 text-[17px] font-editorial">
                     {project.client}
                   </h2>
                 </div>

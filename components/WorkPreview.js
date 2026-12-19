@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import {
-  data_Priya_and_Sharthak,
+  data_Priya_and_Lokash,
   data_akshay_sakshi,
   data_aditya_preeti,
   data_baby_shoot,
@@ -21,10 +21,10 @@ function getDriveImg(url) {
 const projects = [
   {
     number: 1,
-    slug: "priya-sharthak",
-    client: "Priya & Sharthak",
+    slug: "priya-Lokash",
+    client: "Priya & Loukash",
     type: "Wedding",
-    image: getDriveImg(data_Priya_and_Sharthak?.[11]?.link),
+    image: getDriveImg(data_Priya_and_Lokash?.[2]?.link),
   },
   {
     number: 2,
@@ -38,29 +38,29 @@ const projects = [
     slug: "aditya-preeti",
     client: "Aditya & Preeti",
     type: "Wedding",
-    image: getDriveImg(data_aditya_preeti?.[18]?.link),
+    image: getDriveImg(data_aditya_preeti?.[19]?.link),
   },
   {
     number: 4,
     slug: "baby-shoot",
     client: "Baby Shoot",
     type: "Portrait",
-    image: getDriveImg(data_baby_shoot?.[0]?.link),
+    image: getDriveImg(data_baby_shoot?.[24]?.link),
   },
 ];
 
 export default function WorkPreview() {
   return (
-    <section className="border-t border-black/10 px-[8%] py-24">
-      <p className="text-xs tracking-[3px] text-neutral-500">
+    <section className="border-t mb-8 border-black/10 px-[8%] py-18">
+      {/* <p className="text-xs tracking-[3px] text-neutral-500">
         02 / PORTFOLIO
-      </p>
+      </p> */}
 
       <h2 className="mb-12 mt-5 text-5xl sm:text-7xl">
-        Selected <em>work.</em>
+        {/* Selected <em>work.</em> */}
       </h2>
 
-      <div className="grid gap-8 sm:grid-cols-2">
+      <div className="grid gap-8 sm:grid-cols-2 uppercase">
         {projects.map((project) => (
           <Link
             key={project.number}
@@ -77,12 +77,12 @@ export default function WorkPreview() {
               />
             </div>
 
-            <h3 className="mt-4 text-xl">
+            <h3 className="mt-4 text-xl font-editorial font-normal">
               {project.client}
             </h3>
 
             <p className="mt-1 text-sm text-neutral-500">
-              {project.type}
+              {/* {project.type} */}
             </p>
           </Link>
         ))}

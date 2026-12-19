@@ -3,9 +3,9 @@ import Link from "next/link";
 
 const navItems = [
   { name: "Home", href: "/" },
-  { name: "Info", href: "/info" },
+  { name: "About", href: "/info" },
   { name: "Work", href: "/work" },
-  { name: "Contact", href: "/contact" },
+  { name: "Enquiry", href: "/contact" },
 ];
 
 export default function Header() {
@@ -13,25 +13,27 @@ export default function Header() {
     <header className="sticky top-0 z-50 border-b border-black/10 bg-[#EEE5DA] px-5 py-6 backdrop-blur">
       <div className="flex flex-col items-center">
         <Link href="/" className="text-center">
-          <h1 className="text-4xl font-black tracking-[-4px]">
+          <h1 className="text-4xl font-black  tracking-[-4px]">
             AKD
           </h1>
-          <p className="mt-1 text-[8px] font-bold tracking-[3px]">
+          <p className="mt-1 text-[8px] font-bold  tracking-[3px]">
             ART KEYFRAME DESIGN
           </p>
         </Link>
 
-        <nav className="mt-6 flex gap-8 sm:gap-14">
+
+        <nav className="mt-8 font-nature flex w-full items-center justify-center gap-5 sm:gap-12 md:gap-20 lg:gap-28">
           {navItems.map((item) => (
             <Link
               key={item.name}
               href={item.href}
-              className="text-xs uppercase tracking-[2px] transition hover:opacity-50"
+              className="whitespace-nowrap text-[10px] sm:text-sm md:text-base uppercase tracking-[1px] sm:tracking-[2px] font-medium transition hover:opacity-50"
             >
               {item.name}
             </Link>
           ))}
         </nav>
+
       </div>
     </header>
   );

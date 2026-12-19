@@ -70,17 +70,17 @@ export default function Contact() {
     "w-full border-0 border-b border-[#aaa79e] bg-transparent py-3 text-sm text-ink outline-none transition-colors placeholder:text-[#99968e] focus:border-ink";
 
   return (
-    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-16 sm:py-20 lg:px-[8%]">
-      <p className="text-[10px] font-bold tracking-[2px] text-muted">03 / LET’S CONNECT</p>
-      <h1 className="mb-14 mt-7 text-6xl font-medium leading-[0.95] tracking-[-4px] sm:text-8xl lg:text-[clamp(58px,8vw,112px)] lg:tracking-[-7px]">
+    <section className="mx-auto min-h-[calc(100vh-190px)] max-w-[1500px] px-[7%] py-10 sm:py-15 lg:px-[8%]">
+      {/* <p className="text-[10px] font-bold tracking-[2px] text-muted">03 / LET’S CONNECT</p> */}
+      <h1 className="mb-6  text-6xl font-editorial font-medium leading-[0.95] tracking-[-4px] sm:text-8xl lg:text-[clamp(58px,8vw,112px)] lg:tracking-[-7px]">
         Have a project
         <br />
         <em className="font-editorial font-normal">in mind?</em>
       </h1>
 
-      <div className="grid gap-10 border-t border-line pt-10 md:grid-cols-[0.8fr_1.2fr] md:gap-[12%]">
+      <div className="grid gap-10 border-t font-nature border-line pt-10 md:grid-cols-[0.8fr_1.2fr] md:gap-[12%]">
         <div>
-          <p className="max-w-[420px] font-editorial text-[27px] leading-snug">
+          <p className="max-w-[420px] font-nature text-[27px] leading-snug">
             Tell me a little about what you’re creating. Let’s make something memorable.
           </p>
           <a
