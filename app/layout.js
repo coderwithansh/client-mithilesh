@@ -4,7 +4,7 @@ import Footer from "../components/Footer";
 
 export const metadata = {
   title: "AKD — Art Keyframe Design",
-  description: "Creative portfolio — Colorist and Album Designer.",
+  description: "Creative Photography — Colorist and Album Designer.",
 };
 
 export default function RootLayout({ children }) {
