@@ -27,15 +27,27 @@ export default function Contact() {
       message: formData.get("message"),
     };
 
-    formData.append("access_key", "31a5b1c4-4672-4492-b315-48cf80b508cf");
-    formData.append("subject", `New Portfolio Enquiry from ${payload.name}`);
-    formData.append("from_name", "AKD Portfolio");
+    const emailFormData = new FormData();
+    emailFormData.set("access_key", "31a5b1c4-4672-4492-b315-48cf80b508cf");
+    emailFormData.set("name", payload.name);
+    emailFormData.set("email", payload.email);
+    emailFormData.set("replyto", payload.email);
+    emailFormData.set("subject", `New Portfolio Enquiry from ${payload.name}`);
+    emailFormData.set("from_name", "AKD Portfolio");
+    emailFormData.set(
+      "message",
+      [
+        `Project type: ${payload.project}`,
+        `Estimated budget: ${payload.budget || "Not specified"}`,
+        `Message: ${payload.message}`,
+      ].join("\n\n"),
+    );
 
     try {
       // 1. Web3Forms par email bhejein
       const web3Res = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        body: formData,
+        body: emailFormData,
       });
       const result = await web3Res.json();
 

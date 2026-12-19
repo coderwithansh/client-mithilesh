@@ -1,5 +1,11 @@
 import ClientPhoto from "../../components/ClientPhoto";
 
+export const metadata = {
+  title: "About",
+  description:
+    "Learn about Mithlesh AKD, a colorist and album designer creating thoughtful visual stories through color, composition, and detail.",
+};
+
 export default function Info() {
   const clientPhoto = "https://drive.google.com/file/d/12WxwoZJrq1q68if2gmo3twGwXB4D-IqM/view?usp=drive_link";
 
