@@ -103,7 +103,7 @@ export default function Contact() {
             <IoArrowForwardCircle size={18} />
           </a>
           <p className="p-1 text-[9px] font-bold tracking-[1.5px] text-muted">
-            COLOR GRADING · ALBUM DESIGN · CREATIVE DIRECTION
+            COLOR GRADING · EDITORIAL DESIGNER · CREATIVE DIRECTION
           </p>
         </div>
 
@@ -121,7 +121,7 @@ export default function Contact() {
             <select className={fieldClass} name="project" defaultValue="" required>
               <option value="" disabled>Select a service</option>
               <option>Color grading</option>
-              <option>Album design</option>
+              <option>Editorial Designs</option>
               <option>Other</option>
             </select>
           </label>

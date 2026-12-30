@@ -35,7 +35,7 @@ export default function Info() {
               character of their own.
             </p>
             <p className="text-[20px] leading-relaxed text-muted sm:text-[24px]">
-              From thoughtful colour grading to carefully crafted album designs, I
+              From thoughtful colour grading to carefully crafted Editorial Design, I
               focus on creating work that feels considered, cohesive and timeless.
               Every choice, from the smallest detail to the overall visual
               language, has a purpose.
@@ -50,7 +50,7 @@ export default function Info() {
             </span>
             <ul className="mt-3 space-y-1 text-2xl font-nature">
               <li>Colorist</li>
-              <li>Album Designer</li>
+              <li>Editorial Designer</li>
               <li>Visual Storyteller</li>
             </ul>
           </div>

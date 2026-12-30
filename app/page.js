@@ -24,7 +24,7 @@ export default function Home() {
           </h1>
 
           <p className="mt-8 max-w-lg leading-8 font-nature text-neutral-500">
-            Color grading, album artwork and visual storytelling.
+            Color grading, Editorial Designer and visual storytelling.
             Crafted with detail and creativity.
           </p>
 
